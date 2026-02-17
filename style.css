@@ -1,0 +1,118 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  background: #111;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+.navbar .nav-links a {
+  color: #fff;
+  margin: 0 8px;
+  text-decoration: none;
+}
+
+.search-box input {
+  padding: 5px;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 450px;
+  overflow: hidden;
+}
+
+.hero .slides {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 1s ease-in-out;
+}
+
+.hero img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+}
+
+/* ✅ ARROW BUTTONS FIX */
+.hero button.prev,
+.hero button.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  border: none;
+  color: white;
+  font-size: 2rem;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 50%;
+  z-index: 10; /* 👈 ensures buttons stay above the image */
+  transition: background 0.3s;
+}
+
+.hero button.prev:hover,
+.hero button.next:hover {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.hero button.prev {
+  left: 15px;
+}
+
+.hero button.next {
+  right: 15px;
+}
+
+
+.main-content {
+  display: flex;
+  padding: 20px;
+}
+
+.sidebar {
+  width: 20%;
+  background: #f4f4f4;
+  padding: 15px;
+}
+
+.products {
+  width: 80%;
+  padding-left: 20px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 15px;
+}
+
+.product-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  background: #fff;
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.footer {
+  text-align: center;
+  padding: 10px;
+  background: #111;
+  color: #fff;
+}
